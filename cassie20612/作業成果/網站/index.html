@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="18 週手繪與人體結構自主學習規劃，整理 2026 年 9 月 20 日至 10 月 20 日的繪畫資訊。" />
+  <title>把人畫活｜18 週手繪研究計畫</title>
+  <style>
+    :root{--ink:#202b2d;--muted:#647275;--paper:#f7f3eb;--card:#fffdf8;--line:#dce2dc;--sage:#a8c3b1;--deep:#315b52;--coral:#d87761;--yellow:#efc86d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);background:var(--paper);font-family:ui-sans-serif,system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif;line-height:1.7}
+    a{color:inherit} .wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    .hero{min-height:78vh;display:grid;align-items:center;padding:54px 0 66px;background:radial-gradient(circle at 83% 18%,#f0dca8 0 11%,transparent 11.5%),linear-gradient(135deg,#dce8dc 0%,#f7f3eb 57%)}
+    .eyebrow{font-size:.78rem;letter-spacing:.18em;font-weight:800;color:var(--deep);text-transform:uppercase}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}.hero h1{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(3.1rem,8vw,6.7rem);line-height:.98;letter-spacing:-.06em;margin:16px 0 24px;font-weight:900}.hero h1 em{font-style:normal;color:var(--coral)}.lede{font-size:1.18rem;max-width:610px;color:#3e4b4b}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.pill{border:1px solid #a8bdb1;border-radius:99px;padding:6px 12px;font-size:.84rem;background:#ffffff65}.sketch{position:relative;min-height:360px}.orb{position:absolute;width:210px;height:210px;border:2px solid var(--deep);border-radius:50%;left:25%;top:16%;opacity:.72}.orb:before,.orb:after{content:"";position:absolute;border:1px solid var(--deep);border-radius:50%;inset:15px 47px;transform:rotate(26deg)}.orb:after{inset:44px 12px;transform:rotate(-44deg)}.line{position:absolute;background:var(--coral);height:2px;transform-origin:left center}.line.one{width:260px;left:12%;top:57%;transform:rotate(-18deg)}.line.two{width:180px;left:52%;top:62%;transform:rotate(48deg)}.line.three{width:145px;left:40%;top:30%;transform:rotate(118deg)}.note{position:absolute;right:2%;bottom:9%;width:155px;padding:15px;border:1px solid #9db4a5;background:#fffaf0;transform:rotate(5deg);box-shadow:7px 8px 0 #c5d7c8;font-family:Georgia,"Noto Serif TC",serif;font-size:1.05rem}.nav{position:sticky;top:0;z-index:5;background:#f7f3ebee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-inner{display:flex;justify-content:space-between;align-items:center;min-height:60px}.brand{font-weight:900;letter-spacing:.04em}.nav a{text-decoration:none;margin-left:22px;font-size:.9rem;color:var(--muted)}
+    section{padding:84px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.section-head h2{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(2rem,4vw,3.6rem);line-height:1.1;margin:8px 0 0;letter-spacing:-.04em}.section-head p{max-width:440px;color:var(--muted);margin:0}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.week{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:4px;min-height:142px;position:relative}.week:before{content:"";display:block;width:24px;height:4px;background:var(--coral);margin-bottom:13px}.week:nth-child(3n+2):before{background:var(--deep)}.week:nth-child(3n):before{background:var(--yellow)}.week b{font-size:.8rem;color:var(--muted);letter-spacing:.12em}.week h3{font-size:1.08rem;margin:7px 0 4px}.week p{font-size:.92rem;color:#526061;margin:0}.cadence{margin-top:22px;padding:15px 18px;border-left:4px solid var(--deep);background:#e5eee5;color:#3d5650}.anatomy{background:#dce8dc}.anatomy-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:start}.principles{display:grid;gap:12px}.principle{padding:18px 20px;background:#f9f8f1;border:1px solid #c9d6ca}.principle strong{display:block;color:var(--deep);font-size:1.05rem}.principle span{font-size:.92rem;color:var(--muted)}.sources{padding-top:84px}.source-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.source{background:var(--card);border:1px solid var(--line);padding:19px;border-radius:4px;display:flex;flex-direction:column}.source .date{font-size:.78rem;color:var(--coral);font-weight:800}.source h3{font-size:1.02rem;line-height:1.4;margin:9px 0 8px}.source p{font-size:.9rem;color:var(--muted);margin:0 0 16px;flex:1}.source a{font-size:.82rem;color:var(--deep);font-weight:800;text-underline-offset:3px;word-break:break-word}.foot{padding:28px 0 46px;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);margin-top:40px}.stamp{font-variant-numeric:tabular-nums}
+    @media(max-width:820px){.hero{min-height:auto;padding:46px 0 36px}.hero-grid,.anatomy-grid{grid-template-columns:1fr;gap:24px}.sketch{min-height:245px;order:-1}.orb{width:150px;height:150px;left:30%;top:8%}.line.one{width:210px}.line.two{width:130px}.line.three{width:110px}.note{right:4%;bottom:2%;width:130px;font-size:.88rem}.section-head{display:block}.section-head p{margin-top:16px}.timeline{grid-template-columns:repeat(2,1fr)}.source-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.wrap{width:min(100% - 26px,1120px)}.nav-inner{min-height:54px}.nav a{margin-left:10px;font-size:.78rem}.hero h1{font-size:3.45rem}.lede{font-size:1.04rem}.timeline,.source-grid{grid-template-columns:1fr}.week{min-height:auto}.sketch{min-height:220px}.section-head h2{font-size:2.35rem}section{padding:60px 0}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="wrap hero-grid"><div>
+    <div class="eyebrow">Sketchbook / 自主學習研究</div>
+    <h1>把人畫<em>活</em></h1>
+    <p class="lede">一份從「動勢」走向「結構」的 18 週手繪練習計畫。把最近一個月的繪畫資訊，轉成每天拿得起筆的行動。</p>
+    <div class="meta"><span class="pill">繁體中文整理</span><span class="pill">手機友善</span><span class="pill">更新至 2026.10.20</span></div>
+  </div><div class="sketch" aria-label="抽象人體結構線稿裝飾"><div class="orb"></div><i class="line one"></i><i class="line two"></i><i class="line three"></i><div class="note">先找重量，<br>再找形狀。</div></div></div></header>
+  <nav class="nav"><div class="wrap nav-inner"><div class="brand">HAND / FORM</div><div><a href="#plan">18周規劃</a><a href="#anatomy">人體結構</a><a href="#sources">資料來源</a></div></div></nav>
+  <main>
+    <section id="plan"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / practice rhythm</div><h2>18周的規劃</h2></div><p>每週 3 次、每次 30–45 分鐘。每 3 週回看一次，留下「原稿 → 修正 → 新稿」的證據。</p></div>
+      <div class="timeline">
+        <article class="week"><b>WEEK 01–03</b><h3>觀察與線條</h3><p>直線、曲線、負形；每天 10 張 1 分鐘物件速寫。</p></article>
+        <article class="week"><b>WEEK 04–06</b><h3>動勢與重心</h3><p>練習 line of action、站姿重量與 30 秒 gesture。</p></article>
+        <article class="week"><b>WEEK 07–09</b><h3>幾何體建模</h3><p>球、盒、圓柱組成人體；先畫體積，不急著畫細節。</p></article>
+        <article class="week"><b>WEEK 10–12</b><h3>骨點定位</h3><p>頭、胸廓、骨盆、膝、腳；用標記點檢查比例和傾斜。</p></article>
+        <article class="week"><b>WEEK 13–15</b><h3>肌肉與表面</h3><p>從大形到局部，觀察肩、肘、膝的轉折與受力。</p></article>
+        <article class="week"><b>WEEK 16–18</b><h3>整合與作品集</h3><p>完成 3 張長時間人體研究，整理草圖、修正註記與反思。</p></article>
+      </div>
+      <div class="cadence"><strong>一張圖的固定流程：</strong> 1 分鐘動勢 → 3 分鐘大形 → 10 分鐘結構 → 15 分鐘表面 → 3 句檢討。</div>
+    </div></section>
+    <section id="anatomy" class="anatomy"><div class="wrap anatomy-grid"><div><div class="eyebrow">02 / build the figure</div><h2>人體結構</h2><p>人體不是一張平面輪廓，而是互相咬合、會傾斜和轉動的體積。從骨點和大形開始，細節才有依靠。</p></div><div class="principles">
+      <div class="principle"><strong>① 先動勢，後解剖</strong><span>用一條動作線抓脊椎的方向與身體重量；姿勢不成立時，細節無法補救。</span></div>
+      <div class="principle"><strong>② 胸廓 × 骨盆</strong><span>把兩個大體塊當作有角度的容器，先確認彼此的傾斜、距離與旋轉。</span></div>
+      <div class="principle"><strong>③ 用骨點校準</strong><span>鎖定鎖骨凹、肩峰、肘尖、髂前上棘、髕骨等地標，再連接肌肉表面。</span></div>
+      <div class="principle"><strong>④ 用簡單形狀複習</strong><span>球體、盒體、圓柱可快速重建關節；畫完後用不同顏色標出最需要修正的關係。</span></div>
+    </div></div></section>
+    <section id="sources" class="sources"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / field notes</div><h2>最近一個月的手繪資訊</h2></div><p>搜尋區間：<span class="stamp">2026.09.20–2026.10.20</span>。內容以人體、gesture 與結構速寫為主，點擊可回到原始來源。</p></div>
+      <div class="source-grid">
+        <article class="source"><div class="date">2026.09.25 · 影片</div><h3>Draw Anatomy Like A Pro With This 1 Technique</h3><p>以單一方法簡化解剖學習，適合搭配「幾何體建模」週期，先抓大體塊再補細節。</p><a href="https://www.youtube.com/watch?v=r8F50AWMEUo" target="_blank" rel="noopener">前往 YouTube ↗</a></article>
+        <article class="source"><div class="date">2026.09.27 · 文章</div><h3>Female Anatomy Drawing for Artists</h3><p>整理骨骼地標、比例量測與從動勢到結構的步驟，提醒不要只複製外輪廓。</p><a href="https://artcoursework.com/female-anatomy-drawing/" target="_blank" rel="noopener">前往原文 ↗</a></article>
+        <article class="source"><div class="date">2026.10.03 · 影片</div><h3>Gesture Drawing feedback with Disney Animator</h3><p>用回饋檢視 gesture 練習：先讀姿勢、重量與節奏，再進入人體結構的修正。</p><a href="https://www.youtube.com/watch?v=_IHVTDBgXT8" target="_blank" rel="noopener">前往 YouTube ↗</a></article>
+        <article class="source"><div class="date">2026.10.20 查閱 · 活動</div><h3>Figure Drawing Monday: Gesture and Contour</h3><p>以 gesture 與 contour 為主題的 figure drawing 活動，可作為觀摩現場線條與姿勢的延伸練習。</p><a href="https://muscarelle.wm.edu/event/figure-drawing-monday-gesture-and-contour/" target="_blank" rel="noopener">前往活動頁 ↗</a></article>
+      </div>
+      <footer class="foot">整理原則：只摘錄與練習直接相關的概念，未重製來源圖片。最後查閱日期：2026 年 10 月 20 日。</footer>
+    </div></section>
+  </main>
+</body>
+</html>
